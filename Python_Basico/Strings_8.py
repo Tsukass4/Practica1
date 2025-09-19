@@ -1,225 +1,84 @@
-fragmento1 = "La programación es como la vida:"
-fragmento2 = "llena de errores, pero también de posibilidades."
+fragmento1 = "La programación es como la vida:" # Asignación de valor a una variable
+fragmento2 = "llena de errores, pero también de posibilidades." # Asignación de valor a una variable
 
 # concatenamos los dos strings
-frase_completa = fragmento1 + fragmento2
+frase_completa = fragmento1 + fragmento2 # Asignación de valor a una variable
 
 # Imprimimos los dos strings en uno solo
-print(frase_completa)
+print(frase_completa) # Imprime el valor en la consola
 
-fragmento1 = "La programación es como la vida:"
-fragmento2 = "llena de errores, pero también de posibilidades."
-
-# concatenamos los dos strings
-frase_completa = fragmento1 + fragmento2
-
-# Imprimimos los dos strings en uno solo
-print(frase_completa)
-
-La programación es como lavida:llenade errores, pero también de posibilidades.
-
-fragmento1 = "La programación es como la vida:"
-fragmento2 = "llena de errores, pero también de posibilidades."
+fragmento1 = "La programación es como la vida:" # Asignación de valor a una variable
+fragmento2 = "llena de errores, pero también de posibilidades." # Asignación de valor a una variable
 
 # concatenamos los dos strings
-frase_completa = fragmento1 + fragmento2
-
-# Imprimimos los dos strings en uno solo
-print(frase_completa)
-
-fragmento1 = "La programación es como la vida:"
-fragmento2 = "llena de errores, pero también de posibilidades."
-
-# concatenamos los dos strings
-frase_completa = fragmento1 + fragmento2
-
-# Imprimimos los dos strings en uno solo
-print(frase_completa)
-
-La programación es como la vida:llena de errores, pero también de posibilidades.
-
-fragmento1 = "La programación es como la vida:"
-fragmento2 = "llena de errores, pero también de posibilidades."
-
-# concatenamos los dos strings
-frase_completa = fragmento1 +" "+ fragmento2
+frase_completa = fragmento1 +" "+ fragmento2 # Asignación de valor a una variable
 
 # Imprimimos los strings en uno solo
-print(frase_completa)
+print(frase_completa) # Imprime el valor en la consola
 
-fragmento1 = "La programación es como la vida:"
-fragmento2 = "llena de errores, pero también de posibilidades."
+print("String 1 " + "String 2") # Imprime el valor en la consola
 
-# concatenamos los dos strings
-frase_completa = fragmento1 +" "+ fragmento2
+#print(""El tiempo es oro", me dijo.") # Imprime el valor en la consola forma erronea
 
-# Imprimimos los strings en uno solo
-print(frase_completa)
+print('"El tiempo es oro", me dijo.') # Imprime el valor en la consola forma correcta
 
-La programación es como la vida:llena de errores, pero también de posibilidades.
+print("'El tiempo es oro', me dijo.") # Imprime el valor en la consola otra forma correcta
 
-print()
+print("\"El tiempo es oro\", me dijo.") # Imprime el valor en la consola otra forma correcta
 
-print("String 1 " + "String 2")
+print('\'El tiempo es oro\', me dijo.') # Imprime el valor en la consola otra forma correcta
 
-print("String 1 " + "String 2")
-
-String 1 String 2
-
-print(""El tiempo es oro", me dijo.")
-
-print(""El tiempo es oro", me dijo.")
-
-SyntaxError: invalid syntax. Perhaps you forgot a comma?
-
-print('"El tiempo es oro", me dijo.')
-
-print('"El tiempo es oro", me dijo.')
-
-"El tiempo es oro", me dijo
-
-print("'El tiempo es oro', me dijo.")
-
-print("'El tiempo es oro', me dijo.")
-
-'El tiempo es oro', me dijo
-
-print("\"El tiempo es oro\", me dijo.")
-
-print("\"El tiempo es oro\", me dijo.")
-
-"El tiempo es oro", me dijo
-
-print('\'El tiempo es oro\', me dijo.')
-
-print('\'El tiempo es oro\', me dijo.')
-
-'El tiempo es oro', me dijo
-
-# Solicitud de nombrenombre= input("Por favor, introduzca su nombre:\n")
-
-# Incrustación del valor de la variable en la cadena
-print(f"Hola,{nombre}. Tenga un maravilloso día.")
-
-# Solicitud de nombrenombre= input("Por favor, introduzca su nombre:\n")
-
-# Incrustación del valor de la variable en la cadena
-print(f"Hola,{nombre}. Tenga un maravilloso día.")
-
-Por favor, introduzca su nombre:
-Enrique
-Hola, Enrique. Tenga un maravilloso día.
 
 # Solicitud de nombre
-nombre = input("Por favor, introduzca su nombre:\n")
+nombre= input("Por favor, introduzca su nombre:\n")
 
-# Concatenación
-print("Hola, " + nombre + ". Tenga un maravilloso día.")
+# Incrustación del valor de la variable en la cadena
+print(f"Hola,{nombre}. Tenga un maravilloso día.") # Imprime el valor en la consola
 
 # Solicitud de nombre
-nombre = input("Por favor, introduzca su nombre:\n")
+nombre = input("Por favor, introduzca su nombre:\n") # Asignación de valor a una variable
 
 # Concatenación
-print("Hola, " + nombre + ". Tenga un maravilloso día.")
+print("Hola, " + nombre + ". Tenga un maravilloso día.") # Imprime el valor en la consola
 
-PI = 3.14159265359
+PI = 3.14159265359 # Asignación de valor a una variable
 
-print("El valor de PI siempre será " + PI)
+print("El valor de PI siempre será " + PI) # Imprime el valor en la consola
 
-PI = 3.14159265359
+PI = 3.14159265359 # Asignación de valor a una variable
 
-print("El valor de PI siempre será " + PI)
+print(f"El valor de PI siempre será {PI}.") # Imprime el valor en la consola
 
-TypeError: can only concatenate str (not "float") to str
+a = 10 # Asignación de valor a una variable
+b = 30 # Asignación de valor a una variable
 
-PI = 3.14159265359
+resultado = f"La suma de {a} + {b} es: {a + b}" # Asignación de valor a una variable
 
-print(f"El valor de PI siempre será {PI}.")
-
-PI = 3.14159265359
-
-print(f"El valor de PI siempre será {PI}.")
-
-El valor de PI siempre será 3.14159265359.
-
-a = 10
-b = 30
-
-resultado = f"La suma de {a} + {b} es: {a + b}"
-
-print(resultado)
-
-a = 10
-b = 30
-
-resultado = f"La suma de {a} + {b} es: {a + b}"
-
-print(resultado)
-
-La suma de 10 + 30 es: 40
-
-objeto.nombre_metodo()
+print(resultado) # Imprime el valor en la consola
 
 frase= "la imaginación es el principio de la creación."
 
 # Primera letra mayúscula
-frase_convertida =frase.capitalize()print(frase_convertida)
-
-frase= "la imaginación es el principio de la creación."
-
-# Primera letra mayúscula
-frase_convertida =frase.capitalize()print(frase_convertida)
-
-La imaginación es el principio de la creación.
+frase_convertida =frase.capitalize();print(frase_convertida)
 
 # Obtiene el nombre del usuario
-nombre = input("Introduzca su nombre:\n")
+nombre = input("Introduzca su nombre:\n") # Asignación de valor a una variable
 
 # Convierte la primera letra en mayúscula
-nombre_convertido = nombre.capitalize()
+nombre_convertido = nombre.capitalize() # Asignación de valor a una variable
 
-print(f"Hola {nombre_convertido}.")
+print(f"Hola {nombre_convertido}.") # Imprime el valor en la consola
 
-# Obtiene el nombre del usuario
-nombre = input("Introduzca su nombre:\n")
-
-# Convierte la primera letra en mayúscula
-nombre_convertido = nombre.capitalize()
-
-print(f"Hola {nombre_convertido}.")
-
-Introduzca su nombre:
-enrique
-Hola Enrique.
-
-frase = "la imaginación es el principio de la creación."
+frase = "la imaginación es el principio de la creación." # Asignación de valor a una variable
 
 # Todas las letras en mayúsculas
-frase_convertida = frase.upper()
+frase_convertida = frase.upper() # Asignación de valor a una variable
 
-print(frase_convertida)
+print(frase_convertida) # Imprime el valor en la consola
 
-frase = "la imaginación es el principio de la creación."
-
-# Todas las letras en mayúsculas
-frase_convertida = frase.upper()
-
-print(frase_convertida)
-
-LA IMAGINACIÓN ES EL PRINCIPIO DE LA CREACIÓN.
-
-frase = "lA imAgiNAción ES el pRincipiO de LA CREAción."
+frase = "lA imAgiNAción ES el pRincipiO de LA CREAción." # Asignación de valor a una variable
 
 # Todas las letras en minúsculas
-frase_convertida = frase.lower()
+frase_convertida = frase.lower() # Asignación de valor a una variable
 
-print(frase_convertida)
-
-frase = "lA imAgiNAción ES el pRincipiO de LA CREAción."
-
-# Todas las letras en minúsculas
-frase_convertida = frase.lower()
-
-print(frase_convertida)
-
-la imaginación es el principio de la creación.
+print(frase_convertida) # Imprime el valor en la consola
